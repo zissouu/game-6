@@ -1,0 +1,14 @@
+/Users/szyartojeffrey/Desktop/game 6/game6/bin/Debug/net9.0/game6
+/Users/szyartojeffrey/Desktop/game 6/game6/bin/Debug/net9.0/game6.deps.json
+/Users/szyartojeffrey/Desktop/game 6/game6/bin/Debug/net9.0/game6.runtimeconfig.json
+/Users/szyartojeffrey/Desktop/game 6/game6/bin/Debug/net9.0/game6.dll
+/Users/szyartojeffrey/Desktop/game 6/game6/bin/Debug/net9.0/game6.pdb
+/Users/szyartojeffrey/Desktop/game 6/game6/obj/Debug/net9.0/game6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/szyartojeffrey/Desktop/game 6/game6/obj/Debug/net9.0/game6.AssemblyInfoInputs.cache
+/Users/szyartojeffrey/Desktop/game 6/game6/obj/Debug/net9.0/game6.AssemblyInfo.cs
+/Users/szyartojeffrey/Desktop/game 6/game6/obj/Debug/net9.0/game6.csproj.CoreCompileInputs.cache
+/Users/szyartojeffrey/Desktop/game 6/game6/obj/Debug/net9.0/game6.dll
+/Users/szyartojeffrey/Desktop/game 6/game6/obj/Debug/net9.0/refint/game6.dll
+/Users/szyartojeffrey/Desktop/game 6/game6/obj/Debug/net9.0/game6.pdb
+/Users/szyartojeffrey/Desktop/game 6/game6/obj/Debug/net9.0/game6.genruntimeconfig.cache
+/Users/szyartojeffrey/Desktop/game 6/game6/obj/Debug/net9.0/ref/game6.dll
